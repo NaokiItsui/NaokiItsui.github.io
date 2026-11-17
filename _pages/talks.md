@@ -45,9 +45,29 @@ permalink: /talks/
 </ul>
 </div>
 
+
+<div class="jumbotron">
+### Poster (English)
+<ul>
+    <li> <u>Naoki Itsui</u>, Masafumi Udagawa, Takashi Oka, Kitaev Quantum Spin Liquid Driven by Surface Acoustic Waves, New Frontiers in Spintronic and Mesoscopic Physics, ISSP (July 23, 2026)
+    </li>
+    <li> <u>Naoki Itsui</u>, Masafumi Udagawa, Takashi Oka, Kitaev Quantum Spin Liquid Driven by Surface Acoustic Waves, SNU-ISSP Workshop, Seoul National University (May 30, 2026)
+    </li>
+    <li> <u>Naoki Itsui</u>, Masafumi Udagawa, Takashi Oka, Kitaev Quantum Spin Liquid Driven by Surface Acoustic Waves, New Frontiers of Geometry and Topology in Condensed Matter Physics, ISSP (January 28, 2026)
+    </li>
+    <li> <u>Naoki Itsui</u>, Masafumi Udagawa, Takashi Oka, Kitaev Quantum Spin Liquid Driven by Surface Acoustic Waves, SNU-ISSP Workshop, ISSP (November 21, 2025)
+    </li>
+</ul>
+</div>
+
+
 <div class="jumbotron">
 ### Oral (日本語)
 <ul>
+    <li> <u>伍井 直輝</u>, 宇田川 将文, 岡 隆史, 表面弾性波に駆動されたキタエフスピン液体の研究, 第71回物性若手夏の学校, 熊本県 (2026年8月)
+    <br>
+    <span style="color: orange;"><b>優秀発表賞！</b></span>
+    </li>
     <li> <u>伍井 直輝</u>, 宇田川 将文, 岡 隆史, 表面弾性波用いたキタエフスピン液体の研究, 日本物理学会第80回年次大会, 広島大学 (2025年9月)
     </li>
     <li> <u>伍井 直輝</u>, 宇田川 将文, 岡 隆史, 表面弾性波用いたキタエフスピン液体の研究, 第70回物性若手夏の学校, 滋賀県 (2025年8月)
@@ -60,16 +80,6 @@ permalink: /talks/
 </ul>
 </div>
 
-
-<div class="jumbotron">
-### Poster (English)
-<ul>
-    <li> <u>Naoki Itsui</u>, Masafumi Udagawa, Takashi Oka, Kitaev Quantum Spin Liquid Driven by Surface Acoustic Waves, New Frontiers of Geometry and Topology in Condensed Matter Physics, ISSP (January 28, 2026)
-    </li>
-    <li> <u>Naoki Itsui</u>, Masafumi Udagawa, Takashi Oka, Kitaev Quantum Spin Liquid Driven by Surface Acoustic Waves, SNU-ISSP Workshop, ISSP (November 21, 2025)
-    </li>
-</ul>
-</div>
 
 <div class="jumbotron">
 ### Poster (日本語)

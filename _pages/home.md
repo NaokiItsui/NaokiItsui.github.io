@@ -8,6 +8,10 @@ permalink: /
 
 ### <font face="Comic Sans MS">Welcome to Naoki Itsui’s HP</font><br/>
 
+<p>
+  <a class="btn btn-primary" href="{{ '/assets/cv.pdf' | relative_url }}" aria-label="Download Naoki Itsui's curriculum vitae (PDF)">CV (PDF)</a>
+</p>
+
 #### Profile
 <ul>
   <li> Master student at the Department of Physics, Graduate School of Science, the University of Tokyo
