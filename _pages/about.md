@@ -41,7 +41,7 @@ permalink: /about/
 <div class="jumbotron">
   <h3>Experiences</h3>
   <ul>
-     <li> <u>Jan. 2026</u> <br>
+     <li> <u>Nov. 2026</u> <br>
             Research Visit, Okinawa Institute of Science and Technology, Japan <br>
             <a href="https://www.oist.jp/research/research-units/cdqt" target="_blank" rel="noopener noreferrer">Collective Dynamics and Quantum Transport Unit</a> (Shu Zhang) </li>
      <li> <u>Oct. 2025 - Sep. 2026</u> <br>
