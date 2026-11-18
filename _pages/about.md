@@ -41,16 +41,25 @@ permalink: /about/
 <div class="jumbotron">
   <h3>Experiences</h3>
   <ul>
+     <li> <u>Jan. 2026</u> <br>
+            Research Visit, Okinawa Institute of Science and Technology, Japan <br>
+            <a href="https://www.oist.jp/research/research-units/cdqt" target="_blank" rel="noopener noreferrer">Collective Dynamics and Quantum Transport Unit</a> (Shu Zhang) </li>
+     <li> <u>Oct. 2025 - Sep. 2026</u> <br>
+            Organizing Committee Member, 2026 MERIT Student-Led Camp </li>
+     <li> <u>Aug. 2025 - Jul. 2026</u> <br>
+            Organizing Committee Member, 71st Condensed Matter Physics Summer School </li>
      <li> <u>Apr. 2024 - Aug. 2024</u> <br>
             Research Internship, Okinawa Institute of Science and Technology, Japan <br>
-            Research Unit: <a href="https://groups.oist.jp/qsu" target="_blank">Quantum System Unit </a> </li>
+            <a href="https://www.oist.jp/research/research-units/qsu" target="_blank" rel="noopener noreferrer">Quantum Systems Unit</a> (Thomas Busch) </li>
   </ul>
 </div>
 
 <div class="jumbotron">
-  <h3>Award</h3>
+  <h3>Awards</h3>
   <ul>
+     <li> 優秀発表賞, 第71回物性若手夏の学校, 2026年8月 [<a href="https://cmpss.jp/ss2026/program/presenters/" target="_blank" rel="noopener noreferrer">Link</a>] </li>
      <li> ポスター賞, 第70回物性若手夏の学校, 2025年8月 [<a href="https://cmpss.jp/" target="_blank" rel="noopener noreferrer">Link</a>] </li>
+     <li> 広島大学理学部物理学科 卒業論文発表優秀賞, 2025年3月（3次元トポロジカル絶縁体の電磁応答の研究） </li>
   </ul>
 </div>
 
@@ -58,7 +67,7 @@ permalink: /about/
 <div class="jumbotron">
   <h3>Fellowship</h3>
   <ul>
-     <li> 統合物質・情報国際卓越大学院プログラム(MERIT-WINGS), 2025年10月から  </li>
+     <li> 統合物質・情報国際卓越大学院プログラム（MERIT-WINGS）, 東京大学, 2025年10月–2030年3月 </li>
   </ul>
 </div>
 
