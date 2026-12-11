@@ -9,7 +9,7 @@ permalink: /
 ### <font face="Comic Sans MS">Welcome to Naoki Itsui’s HP</font><br/>
 
 <p>
-  <a class="btn btn-primary" href="{{ '/assets/cv.pdf' | relative_url }}" aria-label="Download Naoki Itsui's curriculum vitae (PDF)">CV (PDF)</a>
+  <a class="btn btn-primary" href="{{ '/assets/cv.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open Naoki Itsui's curriculum vitae (PDF) in a new tab">CV (PDF)</a>
 </p>
 
 #### Profile
