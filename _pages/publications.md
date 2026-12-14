@@ -136,7 +136,7 @@ Periodic driving is a powerful tool for controlling quantum matter and realizing
 <script>
 document.querySelectorAll(".pub-copy").forEach(function (button) {
   button.addEventListener("click", function () {
-    var text = button.parentElement.querySelector("pre").textContent;
+    var text = button.closest(".pub-panel").querySelector("pre").textContent;
     navigator.clipboard.writeText(text).then(function () {
       button.textContent = "Copied";
       setTimeout(function () { button.textContent = "Copy"; }, 1500);
